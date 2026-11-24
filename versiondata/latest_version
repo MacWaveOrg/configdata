@@ -1,5 +1,5 @@
-version: "4.5.2"
-release_date: "2026-11-23"
-build_number: "327A1431"
-branch: "4.5"
-update_command: <<< /bin/bash -c "$(curl -fsSL --max-time 60 --retry 3 --retry-delay 2 --retry-connrefused https://raw.githubusercontent.com/MacWaveOrg/MacWave/4.5/lib/selfupdate.sh)" >>>
+version: "4.6.0"
+release_date: "2026-11-24"
+build_number: "328B1519"
+branch: "4.6"
+update_command: <<< /bin/bash -c "$(curl -fsSL --max-time 60 --retry 3 --retry-delay 2 --retry-connrefused https://raw.githubusercontent.com/MacWaveOrg/MacWave/4.6/lib/selfupdate.sh)" >>>
